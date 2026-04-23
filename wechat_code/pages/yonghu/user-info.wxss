@@ -1,0 +1,145 @@
+/* pages/register/register.wxss */
+
+.register-container {
+    min-height: calc(100vh - 44px);
+    box-sizing: border-box;
+}
+
+.content-box {
+    padding:40rpx 24rpx 40rpx 24rpx;
+    background:#f5f7f9;
+    width:100%;
+    min-height:100vh;
+    position:relative;
+    height:auto;
+}
+.userInfo-from{
+    padding:40rpx 24rpx 40rpx 24rpx;
+    background:#f5f7f9;
+    width:100%;
+    min-height:100vh;
+    position:relative;
+    height:auto;
+}
+.item-box{
+    padding:4rpx 0 4rpx 0;
+    margin:0 0 32rpx 0;
+    display:flex;
+    width:100%;
+    border-color:#ddd;
+    border-width:0 0 2rpx 0;
+    align-items:center;
+    border-style:solid;
+    height:auto;
+}
+.item-label{
+    padding:0 20rpx 0 20rpx;
+    color:#333;
+    white-space:nowrap;
+    width:auto;
+    font-size:28rpx;
+    line-height:80rpx;
+    text-align:right;
+}
+.item-input{
+    border:0;
+    border-radius:8rpx;
+    padding:0px 24rpx 0px 24rpx;
+    margin:0 0 0 0;
+    color:#000;
+    flex:1;
+    background:#ffffff00;
+    font-size:28rpx;
+    height:80rpx;
+}
+.item-img{
+    border-radius:100%;
+    object-fit:cover;
+    display:block;
+    width:80rpx;
+    height:80rpx;
+}
+
+.down-item-picker{
+    flex:1;
+    width:100%;
+    height:auto;
+}
+.down-item-picker-text{
+    color:#666;
+    width:100%;
+    font-size:28rpx;
+    line-height:80rpx;
+}
+.save-btn{
+    border:0;
+    border-radius:8rpx;
+    padding:0 40rpx 0 40rpx;
+    margin:0 20rpx 30rpx 0;
+    color:#fff;
+    background:#667580;
+    width:auto;
+    font-size:28rpx;
+    line-height:80rpx;
+    min-width:200rpx;
+    height:80rpx;
+}
+.quite-btn{
+    border:0;
+    border-radius:8rpx;
+    padding:0 40rpx 0 40rpx;
+    margin:0 20rpx 30rpx 0;
+    color:#fff;
+    background:#667580;
+    font-size:28rpx;
+    line-height:80rpx;
+    min-width:200rpx;
+    height:80rpx;
+    padding:0 12px;
+}
+.btn-box{
+    margin:0;
+    flex-direction:column;
+    display:flex;
+    width:100%;
+    justify-content:center;
+    height:auto;
+}
+.item-radio-itemBox{
+    display:flex;
+    align-items:center;
+}
+.item-radio-item{
+    margin:0 20rpx 0 0;
+    display:flex;
+    align-items:center;
+}
+
+.item-checkbox-itemBox{
+    display:flex;
+    align-items:center;
+    display: flex;
+}
+.radio-itemText{
+    color:#666;
+}
+
+.item-checkbox-item{
+    margin:0 20rpx 0 0;
+    display:flex;
+    align-items:center;
+    display: flex;
+    margin-right: 20rpx;
+}
+.radio_active{
+    color:#667580;
+}
+checkbox .wx-checkbox-input {
+    background:#fff;
+    border-color:#666;
+}
+checkbox .wx-checkbox-input.wx-checkbox-input-checked {
+    color:#fff;
+    background:#667580;
+    border-color:#667580;
+}

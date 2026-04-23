@@ -1,0 +1,45 @@
+<view class="index-container">
+    <view class="content">
+        <web-view  wx:if="{{swiperUrl}}" src="{{swiperUrl}}"></web-view>
+<!-- 菜单栏menu -->
+            <view wx:if="{{true}}"   class="grid-box">
+                <block  wx:for="{{frontMenuList}}" wx:key="index" >
+                    <view wx:if="{{item.child.length >1}}" wx:for="{{item.child}}" wx:for-item="child" wx:key="tableName"
+                          class="grid-box-item" bind:tap="menuTap" data-item="{{item}}" data-index="{{index}}">
+                        <text class="iconfont {{child.fontClass}} grid-icon" />
+                        <text class="item-munu">{{child.menu}}</text>
+                    </view>
+                    <view wx:if="{{item.child.length <=1}}" class="grid-box-item" bind:tap="menuTap" data-item="{{item}}" data-index="{{0}}">
+                        <text class="iconfont {{item.fontClass}} grid-icon" />
+                        <text class="item-munu">{{item.menu}}</text>
+                    </view>
+                </block>
+            </view>
+<!-- 商品推荐 -->
+            <view class="max-list-box">
+                <view class="goods-list-title-box">
+                    <view class="goods-list-title-text">社区活动</view>
+                    <text bind:tap="checkMoreTap" data-tablename="shequhuodong"
+                          class="goods-list-title-more">更多
+                    </text>
+                </view>
+                    <view class="list-one-box">
+                        <view class="list-one-item-box" wx:for="{{homeshequhuodongList}}" catchtap="toDetail"
+                              data-item="{{item}}" wx:key="index" data-tablename="shequhuodong"
+                              data-id="{{item.id}}">
+                                    <image wx:if="{{item.tupian}}" class="list-img-one" src="{{item.tupian}}" mode="aspectFill"/>
+                                        <view class="list-title-one">
+活动名称:{{item.huodongmingcheng}}
+                                        </view>
+                                        <view class="list-title-one">
+活动时间:{{item.huodongshijian}}
+                                        </view>
+                                        <view class="list-title-one">
+活动地点:{{item.huodongdidian}}
+                                        </view>
+                        </view>
+                    </view>
+                <!--  默认样式9ok-->
+            </view>
+    </view>
+</view>

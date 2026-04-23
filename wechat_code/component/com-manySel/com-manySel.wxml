@@ -1,0 +1,22 @@
+<view>
+    <van-popup show="{{ show }}" position="bottom" bind:close="toggle" data-key="show">
+        <view class='my-header'>
+            <view id='oncancle' catchtap='onCancel' class="title-cancle">取消</view>
+            <view class="title-allSelect">
+                <view class='check-box'>
+                    <checkbox model:checked="{{checkAll}}" />全选
+                </view>
+            </view>
+            <view catchtap='onConfirm' class="title-confirm">确定
+            </view>
+        </view>
+        <scroll-view scroll-y="true" class="popup-content">
+            <checkbox-group bindchange="selChange">
+                <label class="popup-item" wx:for="{{list}}" wx:key="index">
+                    <text class="checkbox-label">{{item.label}}</text>
+                    <checkbox value="{{item.value}}" checked="{{item.checked}}"></checkbox>
+                </label>
+            </checkbox-group>
+        </scroll-view>
+    </van-popup>
+</view>

@@ -1,0 +1,75 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+        <swiper indicator-dots="{{true}}" autoplay="{{true}}"
+                interval="{{3000}}" class="swiper"
+                vertical="{{false}}" interval="{{3000}}"
+                duration="{{500}}" indicator-color='#00000030'
+                indicator-active-color="#000000"
+                autoplay="{{true}}" circular="{{true}}">
+            <swiper-item class="swiper-item" wx:for="{{pictureList}}" bindtap="previewImgTap"
+                         data-currenturl="{{item}}" wx:key="index">
+                <image wx:if="{{item.length > 1}}" src="{{baseUrl+item}}" mode="aspectFit"
+                       class="swiper-img"></image>
+            </swiper-item>
+        </swiper>
+        <view class="detail-box">
+            <view class="detail-item-box">
+                <view class="detail-item-label">活动名称：</view>
+                <view class="detail-item-text">{{detailList.huodongmingcheng}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">活动类型：</view>
+                <view class="detail-item-text" >{{detailList.huodongleixing}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">活动时间：</view>
+                <view class="detail-item-text">{{detailList.huodongshijian}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">活动地点：</view>
+                <view class="detail-item-text">{{detailList.huodongdidian}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">互动环节：</view>
+                <view class="detail-item-text" >{{detailList.hudonghuanjie}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">注意事项：</view>
+                <view class="detail-item-text" >{{detailList.zhuyishixiang}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">报名时间：</view>
+                <view class="detail-item-text">{{detailList.baomingshijian}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">用户名：</view>
+                <view class="detail-item-text" >{{detailList.yonghuming}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">姓名：</view>
+                <view class="detail-item-text" >{{detailList.xingming}}</view>
+            </view>
+
+            <view class="textarea-box">
+                <view class="textarea-label">活动流程</view>
+                <view class="textarea-text">
+                    <rich-text nodes="{{detailList.huodongliucheng}}"></rich-text>
+                </view>
+            </view>
+        </view>
+
+        <view class="operate_box_detail">
+            <block wx:if="{{centerType?auth.back['活动完成']:auth.front['活动完成']}}">
+                <button class="common-btn"
+                        bind:tap="lishihuodongOnAcross"
+                        data-status_column_name=""
+                        data-tips=""
+                >
+                    活动完成
+                </button>
+            </block>
+        </view>
+    </view>
+
+</view>

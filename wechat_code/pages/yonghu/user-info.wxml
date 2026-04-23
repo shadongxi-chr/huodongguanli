@@ -1,0 +1,80 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="register-container">
+    <view class="content">
+        <view class="userInfo-from">
+                <view class="item-box">
+                    <view class="item-label">用户名</view>
+                    <input class="item-input"
+                           type="text"
+                           disabled="{{disabledForm.yonghuming}}"
+                           placeholder="用户名"
+                           value="{{userInfo.yonghuming}}"
+                           bindinput="valueChange"
+                           data-key="userInfo.yonghuming"/>
+                </view>
+                <view class="item-box">
+                    <view class="item-label">姓名</view>
+                    <input class="item-input"
+                           type="text"
+                           disabled="{{disabledForm.xingming}}"
+                           placeholder="姓名"
+                           value="{{userInfo.xingming}}"
+                           bindinput="valueChange"
+                           data-key="userInfo.xingming"/>
+                </view>
+                <view class="item-box">
+                    <text class="item-label">性别</text>
+                    <picker class="down-item-picker" mode="selector"
+                            disabled="{{disabledForm.xingbie}}"
+                            range="{{xingbieOptions}}"
+                            model:value="{{xingbieIndex}}"
+                            bindchange="xingbieChange">
+                        <view class="down-item-picker-text">
+                            {{userInfo.xingbie||"请选择性别"}}
+                        </view>
+                    </picker>
+                </view>
+                <view class="item-box" bindtap="uploadtouxiang">
+                    <view class="item-label">头像</view>
+                    <image wx:if="{{userInfo.touxiang}}"
+                           class="item-img"
+                           src="{{baseUrl+tool.split(userInfo.touxiang,',')[0]}}"
+                           mode="aspectFill"
+                    >
+                    </image>
+                    <image wx:else
+                           class="item-img"
+                           src="../../static/upload.png"
+                           mode="aspectFill"
+                    >
+                    </image>
+                </view>
+                <view class="item-box">
+                    <view class="item-label">年龄</view>
+                    <input class="item-input"
+                           type="text"
+                           disabled="{{disabledForm.nianling}}"
+                           placeholder="年龄"
+                           value="{{userInfo.nianling}}"
+                           bindinput="valueChange"
+                           data-key="userInfo.nianling"/>
+                </view>
+                <view class="item-box">
+                    <view class="item-label">手机号</view>
+                    <input class="item-input"
+                           type="text"
+                           disabled="{{disabledForm.shoujihao}}"
+                           placeholder="手机号"
+                           value="{{userInfo.shoujihao}}"
+                           bindinput="valueChange"
+                           data-key="userInfo.shoujihao"/>
+                </view>
+            <view class="btn-box">
+                <button class="save-btn" bindtap="saveTap">保存</button>
+                <button class="quite-btn" bindtap="quitTap">退出登录</button>
+            </view>
+            <view class="btn-box">
+            </view>
+        </view>
+    </view>
+</view>

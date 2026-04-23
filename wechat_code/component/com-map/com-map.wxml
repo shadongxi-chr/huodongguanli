@@ -1,0 +1,3 @@
+<view>
+    <map wx:if="{{mapRoute.start && polyline}}" id="map" style="height: 40vh;margin: 20px;width: calc(100% - 40px);" scale="12" latitude="{{mapRoute.start[0]}}" longitude="{{mapRoute.start[1]}}" polyline="{{polyline}}" markers="{{markers}}"></map>
+</view>

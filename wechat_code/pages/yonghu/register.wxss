@@ -1,0 +1,178 @@
+.register-container {
+    padding:40rpx 24rpx 24rpx 24rpx;
+    align-content:center;
+    background:url(http://clfile.zggen.cn/20260318/7244195d8d3e4f7e9705740d4775eb99.jpg) no-repeat center top / cover,#fff;
+    display:flex;
+    width:100%;
+    min-height:100vh;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.register-container {
+    background-image: url("http://clfile.zggen.cn/20260318/7244195d8d3e4f7e9705740d4775eb99.jpg");
+}
+.avatar {
+    border-radius:8rpx;
+    margin:0 auto 24rpx auto;
+    display:none;
+    width:160rpx;
+    height:160rpx;
+}
+.content_register {
+    padding:24rpx 24rpx 24rpx 24rpx;
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.upload-text{
+    color:#000;
+}
+.upload-img {
+    border-radius:16rpx;
+    display:block;
+    width:160rpx;
+    height:160rpx;
+}
+.box-uploadBox{
+    padding:24rpx 24rpx 24rpx 24rpx;
+    width:100%;
+    height:100%;
+}
+.box{
+    margin:0 0 24rpx 0;
+    width:100%;
+    height:auto;
+}
+input{
+    border:0px solid #DDA0DD50;
+    border-radius:8rpx;
+    padding:0px 24rpx 0 24rpx;
+    margin:0 0 0 0;
+    color:#000;
+    background:#ffffff99;
+    width:100%;
+    font-size:28rpx;
+    height:88rpx;
+}
+.select-date{
+    border:0px solid #DDA0DD40;
+    border-radius:8rpx;
+    padding:0 24rpx;
+    margin:0 0 24rpx 0;
+    background:#ffffff99;
+    height:auto;
+}
+.picker-text{
+    color:#666;
+    width:100%;
+    font-size:28rpx;
+    line-height:88rpx;
+}
+.register-btn {
+    border:0;
+    border-radius:8rpx;
+    padding:0 0 0 0;
+    margin:24rpx 0 24rpx 0;
+    color:#fff;
+    background:#667580;
+    width:100%;
+    font-size:32rpx;
+    line-height:88rpx;
+    height:88rpx;
+}
+.radio-box{
+    padding:20rpx 0 20rpx 0;
+    width:100%;
+}
+
+
+.checkbox-box{
+    padding:20rpx 0 20rpx 0;
+    width:100%;
+}
+.checkbox-label{
+    padding:0 0 12rpx 0;
+}
+.checkbox-group-box{
+    display:flex;
+    align-items:center;
+}
+.code-box{
+    margin:0 0 24rpx 0;
+    display:flex;
+    width:100%;
+    flex-wrap:wrap;
+    height:auto;
+    position: relative;
+}
+.send-code-btn {
+    white-space: nowrap;
+    border:0;
+    border-radius:0 8rpx 8rpx 0;
+    padding:0 0 0 0;
+    margin:0 0 0 0;
+    color:#fff;
+    background:#00B0BE;
+    width:168rpx;
+    font-size:28rpx;
+    line-height:88rpx;
+    height:88rpx;
+}
+.code-input{
+    border:0px solid #DDA0DD50;
+    border-radius:8rpx 0 0 8rpx;
+    padding:0 24rpx 0 24rpx;
+    margin:0 0 0 0;
+    color:#000;
+    background:#ffffff99;
+    width:calc(100% - 168rpx);
+    font-size:28rpx;
+    height:88rpx;
+}
+
+.item-box{
+    margin:0 0 24rpx 0;
+    width:100%;
+    height:auto;
+}
+.item-label{
+}
+
+.item-radio-itemBox{
+    display:flex;
+    align-items:center;
+}
+
+.active{
+    color:#00B0BE;
+}
+
+.radio-itemText{
+    color:#666;
+}
+
+.checkBox-active{
+    color:#fff;
+}
+.checkBox-itemText{
+    color:#666;
+}
+.item-checkbox-itemBox{
+    display:flex;
+    align-items:center;
+}
+.item-checkbox-item{
+    margin:0 20rpx 0 0;
+    display:flex;
+    align-items:center;
+}
+checkbox .wx-checkbox-input {
+    background:#fff;
+    border-color:#666;
+}
+checkbox .wx-checkbox-input.wx-checkbox-input-checked {
+    color:#fff;
+    background:#00B0BE;
+    border-color:#00B0BE;
+}

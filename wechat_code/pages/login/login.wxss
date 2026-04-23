@@ -1,0 +1,157 @@
+.login-container{
+    padding:40rpx 24rpx 24rpx 24rpx;
+    align-content:center;
+    background:url(http://clfile.zggen.cn/20260318/7244195d8d3e4f7e9705740d4775eb99.jpg) no-repeat center top / cover,#fff;
+    display:flex;
+    min-height:100vh;
+    align-items:center;
+    flex-wrap:wrap;
+    height:auto;
+}
+.login-container{
+    background-image: url("http://clfile.zggen.cn/20260318/7244195d8d3e4f7e9705740d4775eb99.jpg");
+}
+.login-container .content{
+    padding:24rpx 24rpx 24rpx 24rpx;
+    display:block;
+    width:100%;
+    height:auto;
+}
+.avatar{
+    border-radius:8rpx;
+    margin:0 auto 24rpx auto;
+    display:none;
+    width:160rpx;
+    height:160rpx;
+}
+.box{
+    margin:0 0 24rpx 0;
+    width:100%;
+    height:auto;
+}
+.box.label{
+}
+.code-box .label{
+}
+.section .label{
+}
+input{
+    border:0px solid #DDA0DD50;
+    border-radius:8rpx;
+    padding:0px 24rpx 0 24rpx;
+    margin:0 0 0 0;
+    color:#000;
+    background:#ffffff99;
+    width:100%;
+    font-size:28rpx;
+    height:88rpx;
+}
+
+.section {
+    padding:0!important;
+    border:0px solid #DDA0DD50;
+    border-radius:8rpx;
+    padding:0 24rpx;
+    margin:0 0 24rpx 0;
+    background:#ffffff99;
+    width:100%;
+    height:auto;
+}
+.picker-text{
+    color:#666;
+    width:100%;
+    font-size:28rpx;
+    line-height:88rpx;
+    max-width: calc(100% - 48rpx)!important;
+    padding: 0 24rpx 0 24rpx;
+}
+.login-btn{
+    border:0;
+    border-radius:8rpx;
+    padding:0 0 0 0;
+    margin:24rpx 0 40rpx 0;
+    color:#fff;
+    background:#667580;
+    width:100%;
+    font-size:32rpx;
+    line-height:88rpx;
+    height:88rpx;
+}
+.face-btn{
+    border:0;
+    border-radius:8rpx;
+    padding:0 0 0 0;
+    margin:24rpx 0 40rpx 0;
+    color:#fff;
+    background:#667580;
+    width:100%;
+    font-size:32rpx;
+    line-height:88rpx;
+    height:88rpx;
+    text-align: center;
+}
+.box2{
+    margin:0 0 24rpx 0;
+    display:flex;
+    width:100%;
+    flex-wrap:wrap;
+    height:auto;
+}
+.forgot-password,.face-recognition{
+    border-radius:8rpx;
+    padding:8rpx 16rpx 8rpx 16rpx;
+    margin:0 0 20rpx auto;
+    color:#999;
+    background:#fff;
+    display:inline-block;
+    font-size:28rpx;
+}
+.register-btn{
+    border-radius:8rpx;
+    padding:8rpx 16rpx 8rpx 16rpx;
+    margin:0 10rpx 20rpx 0;
+    color:#667580;
+    background:#fff;
+    display:inline-block;
+    font-size:28rpx;
+}
+
+.code-box{
+    margin:0 0 24rpx 0;
+    display:flex;
+    width:100%;
+    flex-wrap:wrap;
+    height:auto;
+}
+.code-input{
+    border:0px solid #DDA0DD50;
+    border-radius:8rpx 0 0 8rpx;
+    padding:0 24rpx 0 24rpx;
+    margin:0 0 0 0;
+    color:#000;
+    background:#ffffff99;
+    width:calc(100% - 168rpx);
+    font-size:28rpx;
+    height:88rpx;
+}
+
+.img-code {
+    border:0px solid #DDA0DD50;
+    border-radius:0 8rpx 8rpx 0;
+    padding:0 0 0 0;
+    margin:0 0 0 0;
+    background:#00B0BE;
+    display:flex;
+    width:168rpx;
+    border-width:4rpx 4rpx 4rpx 0;
+    justify-content:center;
+    align-items:center;
+    height:88rpx;
+}
+
+#captchaCanvas {
+    height: 100%;
+}
+
+
+

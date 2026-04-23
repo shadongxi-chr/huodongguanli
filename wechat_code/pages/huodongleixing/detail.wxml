@@ -1,0 +1,16 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+        <view class="detail-box">
+            <view class="detail-item-box">
+                <view class="detail-item-label">活动类型：</view>
+                <view class="detail-item-text" >{{detailList.huodongleixing}}</view>
+            </view>
+
+        </view>
+
+        <view class="operate_box_detail">
+        </view>
+    </view>
+
+</view>

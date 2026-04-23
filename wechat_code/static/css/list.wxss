@@ -1,0 +1,620 @@
+.list-container .content {
+    padding:24rpx 24rpx 160rpx 24rpx;
+    background:#f5f7f9;
+    width:100%;
+    min-height:100vh;
+    position:relative;
+    height:auto;
+}
+.list-container .search{
+    display:flex;
+    width:100%;
+    min-height:100rpx;
+    justify-content:space-between;
+    position:relative;
+    align-items:center;
+}
+.list-container .search-inp-box{
+    border:2rpx solid #ddd;
+    background-color:#fff;
+    border-radius:60rpx;
+    margin:0 10rpx 0 10rpx;
+    color:#333333;
+    flex:1;
+    display:flex;
+    font-size:24rpx;
+    line-height:72rpx;
+    align-items:center;
+    height:72rpx;
+}
+.list-container .search-input{
+    background:none;
+    height:100%;
+}
+.list-container .searchBtn{
+    border-radius:60rpx;
+    padding:0 30rpx 0 30rpx;
+    margin:0 10rpx 0 10rpx;
+    color:#fff;
+    background:#00B0BE;
+    font-size:28rpx;
+    line-height:72rpx;
+    height:72rpx;
+}
+.list-container .categoryFlag-box{
+    background:none;
+    width:100%;
+    height:auto;
+}
+.list-container .category-screen{
+    padding:0;
+    margin:0px 16rpx 0 0;
+    z-index:99;
+    color:#fff;
+    white-space:nowrap;
+    font-size:26rpx;
+    line-height:84rpx;
+    right:0;
+    border-radius:40rpx;
+    top:132rpx;
+    background:#DDA0DD;
+    width:84rpx;
+    position:absolute;
+    text-align:center;
+}
+.list-container .silder{
+    white-space:nowrap;
+    background:none;
+    display:flex;
+    width:100%;
+    height:auto;
+}
+.list-container .tab{
+    cursor:pointer;
+    border:0px solid #e6e6e6;
+    border-radius:60rpx;
+    padding:0 20rpx 0 20rpx;
+    box-shadow:0 8rpx 12rpx #00000010;
+    margin:0 10rpx 0 10rpx;
+    color:#333;
+    background:#fff;
+    display:inline-block;
+    width:auto;
+    font-size:28rpx;
+    line-height:72rpx;
+}
+.list-container .active_tab {
+    cursor:pointer;
+    border-radius:60rpx;
+    padding:0 20rpx 0 20rpx;
+    margin:0 10rpx 0 10rpx;
+    color:#fff;
+    background:#667580;
+    display:inline-block;
+    width:auto;
+    font-size:28rpx;
+    line-height:72rpx;
+}
+
+.list-container .add-btn{
+    border:0;
+    z-index:999;
+    color:#fff;
+    bottom:120rpx;
+    font-size:28rpx;
+    line-height:80rpx;
+    right:132rpx;
+    border-radius:100%;
+    box-shadow:0 0px 0px #00000030;
+    outline:none;
+    background:#ff7f51;
+    width:88rpx;
+    position:absolute;
+    height:88rpx;
+z-index: 1!important;
+}
+.list-container .list-box{
+    padding:24rpx 24rpx 160rpx 24rpx;
+    background:#f5f7f9;
+    width:100%;
+    min-height:100vh;
+    position:relative;
+    height:auto;
+}
+
+.list-container .operate-box{
+    padding:8rpx 20rpx 8rpx 20rpx;
+    display:flex;
+    width:100%;
+    justify-content:space-between;
+    height:auto;
+}
+.list-container .edit-box{
+    display:flex;
+}
+.list-container .edit-icons{
+    margin:0 8rpx 0 0;
+    color:#666;
+    display:inline-block;
+    font-size:28rpx;
+    line-height:1;
+}
+.list-container .edit-text{
+    color:#666;
+    display:inline-block;
+    font-size:28rpx;
+    line-height:1;
+}
+.list-container .delete-box{
+    display:flex;
+}
+.list-container .del-icons{
+    margin:0 8rpx 0 0;
+    color:#666;
+    display:inline-block;
+    font-size:28rpx;
+    line-height:1;
+}
+.list-container .del-text{
+    color:#666;
+    display:inline-block;
+    font-size:28rpx;
+    line-height:1;
+}
+
+.list-container .list-box .goods-item{
+    border-radius:16rpx;
+    box-shadow:0 8rpx 12rpx #00000010;
+    margin:0 0 32rpx 0;
+    background:#fff;
+    display:flex;
+    width:100%;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    height:auto;
+    position: relative;
+}
+.list-container .list-box .goods-img{
+    border-radius:16rpx 0 0 16rpx;
+    object-fit:cover;
+    display:block;
+    width:30%;
+    height:200rpx;
+}
+
+.list-container .goods-title2-box{
+    padding:0 0 0 0;
+    margin:0 0 0 0;
+    width:69%;
+    height:auto;
+}
+.list-container .goods-title{
+    padding:10rpx 20rpx 4rpx 20rpx;
+    margin:0 0 0 0;
+    overflow:hidden;
+    color:#333;
+    white-space:nowrap;
+    width:100%;
+    font-size:28rpx;
+    line-height:1.4;
+    text-overflow:ellipsis;
+}
+.list-container .list_price{
+    padding:0 20rpx 0 20rpx;
+    margin:0 0 0 0;
+    color:#ff0000;
+    width:100%;
+    font-size:28rpx;
+    line-height:48rpx;
+    text-align:right;
+}
+
+.list-container .goodsList-box{
+    padding:0;
+    margin:40rpx 0 0 0;
+    width:100%;
+    height:auto;
+}
+.list-container .news-box{
+    padding:0;
+    margin:60rpx 0 20rpx 0;
+    width:100%;
+    height:auto;
+}
+.list-container .news-item{
+    border:0px solid #eeeeee;
+    border-radius:16rpx;
+    box-shadow:0 8rpx 12rpx #00000010;
+    margin:0 0 32rpx 0;
+    background:#fff;
+    display:flex;
+    width:100%;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    height:auto;
+}
+.list-container .news-item-image{
+    border-radius:16rpx 0 0 16rpx;
+    object-fit:cover;
+    display:block;
+    width:30%;
+    height:200rpx;
+}
+.list-container .news-item-body{
+    padding:20rpx 0 20rpx 0;
+    margin:0 0 0 0;
+    display:flex;
+    width:69%;
+    flex-wrap:wrap;
+    height:auto;
+    order:2;
+}
+.list-container .news-item-title{
+    padding:4rpx 20rpx 4rpx 20rpx;
+    margin:0 0 0 0;
+    overflow:hidden;
+    color:#000;
+    white-space:nowrap;
+    width:100%;
+    font-size:28rpx;
+    line-height:1.4;
+    text-overflow:ellipsis;
+
+}
+.list-container .news-item-introduction{
+    padding:4rpx 20rpx 4rpx 20rpx;
+    margin:0 0 0 0;
+    overflow:hidden;
+    color:#666;
+    white-space:nowrap;
+    width:100%;
+    font-size:28rpx;
+    line-height:1.4;
+    text-overflow:ellipsis;
+    text-align:left;
+    order:3;
+}
+.list-container .news-item-text{
+
+    padding:0 20rpx 0 20rpx;
+
+    margin:0 0 0 0;
+
+    color:#999;
+
+    width:100%;
+
+    font-size:28rpx;
+
+    line-height:48rpx;
+
+    text-align:left;
+}
+.list-container .index-box {
+}
+.list-container .hot-title{
+    padding:0 0 0 0;
+    color:#333;
+    background:none;
+    display:inline-block;
+    width:100%;
+    font-size:32rpx;
+    border-color:#667580;
+    border-width:0 0 4rpx 0;
+    line-height:72rpx;
+    border-style:solid;
+}
+
+.list-container .hots-index-box{
+    margin:40rpx 0 0 0;
+    background:none;
+    width:100%;
+    height:auto;
+}
+.list-container .hots-list-box{
+    padding:0;
+    margin:40rpx 0 0 0;
+    background:none;
+    display:flex;
+    width:100%;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    height:auto;
+}
+.list-container .hots-item-box{
+    border-radius:20rpx;
+    box-shadow:0 8rpx 12rpx #00000010;
+    background:#fff;
+    width:48%;
+    height:auto;
+}
+.list-container .hots-img{
+    border-radius:20rpx 20rpx 0 0;
+    object-fit:cover;
+    display:block;
+    width:100%;
+    height:240rpx;
+}
+.list-container .hots-title{
+    padding:4rpx 20rpx 4rpx 20rpx;
+    overflow:hidden;
+    color:#333;
+    white-space:nowrap;
+    width:100%;
+    font-size:28rpx;
+    line-height:48rpx;
+    text-overflow:ellipsis;
+}
+.list-container .hots-item-time{
+    padding:0 8rpx 0 8rpx;
+    color:#999;
+    font-size:24rpx;
+    line-height:48rpx;
+    text-align:right;
+}
+
+
+
+.list-container .icons {
+    width: 6vw;
+    position: absolute;
+    left: 20rpx;
+    line-height: 6vh;
+    font-size: 30rpx;
+}
+
+
+.list-container .nodata {
+    flex-grow: 1;
+    /* color: rgb(167, 162, 162); */
+    background-color: rgba(240, 239, 239, 0.918);
+    font-size: 24rpx;
+    letter-spacing: 2rpx;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* 弹出层 */
+.list-container .info-right {
+    position: fixed;
+    z-index: 999;
+    height: 100%;
+    right: 0;
+    top: 0;
+    padding:120rpx 0 0;
+    background:#a7cff9;
+    overflow-y: scroll;
+    width:300px;
+}
+
+
+/* 自定义内容（根据自己需求更改,可删除） */
+.list-container .screen-time-box{
+    padding:20rpx 0 20rpx 0;
+    width:100%;
+}
+.list-container .screen-time-label{
+    padding:0 0 20rpx 20rpx;
+    width:100%;
+    font-size:24rpx;
+}
+
+.list-container .screen-time-itemBox{
+    display:flex;
+    width:100%;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.list-container .screen-time-item{
+    border-radius:40rpx;
+    background:#fff;
+    width:40%;
+    line-height:60rpx;
+    text-align:center;
+    height:60rpx;
+}
+
+.list-container .screen-time-line{
+    background:#fff;
+    width:10%;
+    height:6rpx;
+}
+.list-container .screen-custom-box{
+    padding:20rpx 0 20rpx 0;
+    width:100%;
+}
+.list-container .screen-custom-label{
+    padding:0 0 20rpx 20rpx;
+    width:100%;
+    font-size:24rpx;
+}
+
+.list-container .screen-custom-itemBox{
+    display:flex;
+    width:100%;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+.list-container .screenTab{
+    border-radius:40rpx;
+    margin:10rpx 0 10rpx 0;
+    background:#fff;
+    width:30%;
+    line-height:72rpx;
+    text-align:center;
+}
+
+.list-container .screenTabActive{
+    border-radius:40rpx;
+    margin:10rpx 0 10rpx 0;
+    background:#138bff;
+    width:30%;
+    line-height:72rpx;
+    text-align:center;
+}
+.list-container .screen-intervalInput-box{
+    padding:20rpx 0 20rpx 0;
+    width:100%;
+}
+.list-container .screen-intervalInput-label{
+    padding:0 0 20rpx 20rpx;
+    width:100%;
+    font-size:24rpx;
+    min-width:25%!important;
+}
+.list-container .screen-intervalInput-itemBox{
+    display:flex;
+    width:100%;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.list-container .screen-intervalInput-item::placeholder {
+    font-size: 24rpx!important;
+}
+
+.list-container .screen-intervalInput-item{
+    border-radius:40rpx;
+    background:#fff;
+    width:40%;
+    line-height:60rpx;
+    text-align:center;
+    height:60rpx;
+    flex:1!important;
+}
+
+.list-container .screen-intervalInput-line{
+    background:#fff;
+    width:10%;
+    height:6rpx;
+}
+.list-container .screen-intervalInput-line{
+    background:#fff;
+    width:10%;
+    height:6rpx;
+}
+
+.list-container .screen-input-box{
+    padding:20rpx 0 20rpx 0;
+    display:flex;
+    width:100%;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.list-container .screen-input-label{
+    padding:0 0 0 20rpx;
+    width:18%;
+    font-size:24rpx;
+}
+
+.list-container .screen-btn-box{
+    margin:20rpx 0 0;
+    display:flex;
+    width:100%;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.list-container .screen-btn-reset{
+    color:#888;
+    background:#fff;
+    width:30%;
+    line-height:60rpx;
+    text-align:center;
+    height:60rpx;
+}
+.list-container .screen-btn-confirm{
+    color:#fff;
+    background:#138bff;
+    width:30%;
+    line-height:60rpx;
+    text-align:center;
+    height:60rpx;
+}
+
+.list-container .sort_box{
+    padding:40rpx 20rpx 40rpx 20rpx;
+    display:flex;
+    width:100%;
+    justify-content:center;
+    position:relative;
+    flex-wrap:wrap;
+    height:auto;
+}
+.list-container .price_box{
+    padding:0px;
+    background:none;
+    display:flex;
+    width:auto;
+    align-items:center;
+    position:relative;
+    height:auto;
+}
+.list-container .price_icon{
+    color:#000;
+    width:32rpx;
+    height:32rpx;
+}
+.list-container .price_text{
+    color:#000;
+    font-size:24rpx;
+}
+.list-container .click_box{
+    padding:0px;
+    background:none;
+    display:flex;
+    width:auto;
+    align-items:center;
+    position:relative;
+    height:auto;
+}
+.list-container .click_icon{
+    color:#000;
+    width:32rpx;
+    height:32rpx;
+}
+.list-container .click_text{
+    color:#000;
+    font-size:24rpx;
+}
+.list-container .storeup_box{
+    padding:0px;
+    background:none;
+    display:flex;
+    width:auto;
+    align-items:center;
+    position:relative;
+    height:auto;
+}
+.list-container .storeup_icon{
+    color:#000;
+    width:32rpx;
+    height:32rpx;
+}
+.list-container .storeup_text{
+    color:#000;
+    font-size:24rpx;
+}
+.list-container .thumbsup_box{
+    padding:0px;
+    background:none;
+    display:flex;
+    width:auto;
+    align-items:center;
+    position:relative;
+    height:auto;
+}
+.list-container .thumbsup_icon{
+    color:#000;
+    width:32rpx;
+    height:32rpx;
+}
+.list-container .thumbsup_text{
+    color:#000;
+    font-size:24rpx;
+}

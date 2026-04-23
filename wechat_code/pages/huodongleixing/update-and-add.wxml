@@ -1,0 +1,23 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="update-container">
+    <view class="content">
+        <view class="form-box">
+            <view class="item-box">
+                <view class="item-label">活动类型</view>
+                <input class="item-input"
+                       type="text"
+                       disabled="{{disabledForm.huodongleixing==true}}"
+                       placeholder="活动类型"
+                       value="{{ruleForm.huodongleixing}}"
+                       bindinput="valueChange"
+                       data-key="ruleForm.huodongleixing"/>
+            </view>
+        </view>
+        <view class="btn-box">
+            <button  class="submit-btn"
+                     bindtap="onSubmitTap">提交
+            </button>
+        </view>
+    </view>
+
+</view>

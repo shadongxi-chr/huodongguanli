@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.cl.dao.YiyuyuehuodongDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.cl.entity.YiyuyuehuodongEntity" id="yiyuyuehuodongMap">
+        <result property="huodongmingcheng" column="huodongmingcheng"/>
+        <result property="tupian" column="tupian"/>
+        <result property="huodongleixing" column="huodongleixing"/>
+        <result property="huodongshijian" column="huodongshijian"/>
+        <result property="huodongdidian" column="huodongdidian"/>
+        <result property="hudonghuanjie" column="hudonghuanjie"/>
+        <result property="zhuyishixiang" column="zhuyishixiang"/>
+        <result property="huodongliucheng" column="huodongliucheng"/>
+        <result property="baomingshijian" column="baomingshijian"/>
+        <result property="yonghuming" column="yonghuming"/>
+        <result property="xingming" column="xingming"/>
+    </resultMap>
+
+    <select id="selectListView"
+		resultType="com.cl.entity.view.YiyuyuehuodongView" >
+
+		SELECT  yiyuyuehuodong.* FROM yiyuyuehuodong  yiyuyuehuodong 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.cl.entity.view.YiyuyuehuodongView" >
+		SELECT * FROM yiyuyuehuodong  yiyuyuehuodong <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+
+
+</mapper>

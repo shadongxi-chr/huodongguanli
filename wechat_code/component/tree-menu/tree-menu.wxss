@@ -1,0 +1,93 @@
+.treeList {
+    box-sizing: border-box;
+    position: relative;
+    font-size: 30rpx;
+    width: 100%;
+    display: flex;
+}
+.line {
+    position: absolute;
+    height: calc(100% - 30rpx);
+    width: 0px;
+    border-left: 2rpx dashed #999999;
+    left: 20rpx;
+    top: 46rpx;
+}
+.title {
+    display: flex;
+    align-items: center;
+}
+.title .icon {
+    height: 38rpx;
+    width: 38rpx;
+    line-height: 38rpx;
+    text-align: center;
+    margin-right: 10rpx;
+    border: 2rpx solid #cccccc;
+    color: #cccccc;
+}
+.title .icon .dot {
+    width: 20rpx;
+    height: 20rpx;
+    background: #f0f0f0;
+    margin: 9rpx 0 0 9rpx;
+    border-radius: 50%;
+}
+.iconfont {
+    font-size: 42rpx;
+}
+.title .btn {
+    padding: 8rpx 20rpx;
+    border: 2rpx solid #555555;
+    color: #555555;
+    font-size: 24rpx;
+    margin-left: 4rpx;
+    border-radius: 8rpx;
+}
+/* 组件 */
+
+.list_item_center{
+    border-radius:0;
+    box-shadow:0 0px 0px #00000020;
+    padding:0 20rpx 0 20rpx;
+    margin:0 0 0 0;
+    background:#fff;
+    display:flex;
+    width: 100%;
+    border-color:#dddddd;
+    border-width:0 0 2rpx 0;
+    align-items:center;
+    border-style:solid;
+    height:auto;
+}
+.list-icon{
+    color:#999;
+    width:28rpx;
+    font-size:28rpx;
+    line-height:28rpx;
+}
+.second-box .list-icon {
+    top: 0 !important;
+}
+.list-text{
+    padding:0 20rpx 0 20rpx;
+    color:#333;
+    flex:1;
+    font-size:28rpx;
+    line-height:96rpx;
+}
+.second-box{
+    width:100%;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.list-img{
+    border-radius:60rpx;
+    color:#667580;
+    background:none;
+    width:84rpx;
+    font-size:48rpx;
+    line-height:84rpx;
+    text-align:center;
+}

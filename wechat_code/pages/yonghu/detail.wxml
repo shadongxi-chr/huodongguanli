@@ -1,0 +1,28 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+        <view class="detail-box">
+            <view class="detail-item-box">
+                <view class="detail-item-label">姓名：</view>
+                <view class="detail-item-text" >{{detailList.xingming}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">性别：</view>
+                <view class="detail-item-text" >{{detailList.xingbie}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">年龄：</view>
+                <view class="detail-item-text" >{{detailList.nianling}}</view>
+            </view>
+            <view class="detail-item-box">
+                <view class="detail-item-label">手机号：</view>
+                <view class="detail-item-text" >{{detailList.shoujihao}}</view>
+            </view>
+
+        </view>
+
+        <view class="operate_box_detail">
+        </view>
+    </view>
+
+</view>

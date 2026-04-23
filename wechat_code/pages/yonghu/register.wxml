@@ -1,0 +1,73 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="register-container">
+    <view class="content_register">
+        <view class="avatar-box">
+            <image class="avatar" src="http://codegen.caihongy.cn/20201114/7856ba26477849ea828f481fa2773a95.jpg" mode="aspectFit"/>
+        </view>
+        <view class="box">
+            <input type="text"
+                   placeholder="用户名"
+                   value="{{ruleForm.yonghuming}}"
+                   bindinput="valueChange"
+                   data-key="ruleForm.yonghuming"/>
+        </view>
+        <view class="box">
+            <input password
+                   placeholder="请输入密码"
+                   value="{{ruleForm.mima}}"
+                   bindinput="valueChange"
+                   data-key="ruleForm.mima"/>
+        </view>
+        <view class="box">
+            <input password
+                   placeholder="请确认密码"
+                   value="{{ruleForm.mima2}}"
+                   bindinput="valueChange"
+                   data-key="ruleForm.mima2"/>
+        </view>
+        <view class="box">
+            <input type="text"
+                   placeholder="姓名"
+                   value="{{ruleForm.xingming}}"
+                   bindinput="valueChange"
+                   data-key="ruleForm.xingming"/>
+        </view>
+        <view class="item-box">
+            <picker mode="selector" range="{{xingbieOptions}}"
+                    model:value="{{xingbieIndex}}" bindchange="xingbieChange">
+                <input type="text" placeholder="性别"
+                       value="{{ruleForm.xingbie||'请选择性别'}}"/>
+            </picker>
+        </view>
+        <view class="box-uploadBox" bindtap="uploadtouxiang">
+            <image wx:if="{{ruleForm.touxiang}}"
+                   class="upload-img"
+                   src="{{baseUrl+tool.split(ruleForm.touxiang,',')[0]}}"
+                   mode="aspectFill"
+            >
+            </image>
+            <image wx:else
+                   class="upload-img"
+                   src="../../static/upload.png"
+                   mode="aspectFill"
+            >
+            </image>
+            <view class="upload-text">头像</view>
+        </view>
+        <view class="box">
+            <input type="text"
+                   placeholder="年龄"
+                   value="{{ruleForm.nianling}}"
+                   bindinput="valueChange"
+                   data-key="ruleForm.nianling"/>
+        </view>
+        <view class="box">
+            <input type="text"
+                   placeholder="手机号"
+                   value="{{ruleForm.shoujihao}}"
+                   bindinput="valueChange"
+                   data-key="ruleForm.shoujihao"/>
+        </view>
+        <button class="register-btn" bindtap="register">注册</button>
+    </view>
+</view>

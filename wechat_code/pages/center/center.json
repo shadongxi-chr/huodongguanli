@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "tree-menu": "/component/tree-menu/tree-menu",
+    "com-popup": "/component/com-popup/com-popup",
+    "van-transition": "@vant/weapp/transition/index"
+  },
+  "navigationBarTitleText": "我的",
+  "navigationBarBackgroundColor":"#667580",
+  "navigationBarTextStyle": "white"
+}

@@ -1,0 +1,122 @@
+<wxs module="tool" src="../../utils/tool.wxs"></wxs>
+<view class="update-container">
+    <view class="content">
+        <view class="form-box">
+            <view class="item-box">
+                <view class="item-label">活动名称</view>
+                <input class="item-input"
+                       type="text"
+                       disabled="{{disabledForm.huodongmingcheng==true}}"
+                       placeholder="活动名称"
+                       value="{{ruleForm.huodongmingcheng}}"
+                       bindinput="valueChange"
+                       data-key="ruleForm.huodongmingcheng"/>
+            </view>
+            <view class="item-box" bindtap="uploadtupian">
+                <view class="item-label">图片</view>
+                <image wx:if="{{ruleForm.tupian}}"
+                       class="item-img"
+                       src="{{baseUrl+tool.split(ruleForm.tupian,',')[0]}}"
+                       mode="aspectFill"
+                >
+                </image>
+                <image wx:else
+                       class="item-img"
+                       src="../../static/upload.png"
+                       mode="aspectFill"
+                       >
+                </image>
+            </view>
+            <view class="item-box">
+                <view class="item-label">活动类型</view>
+                <picker class="down-item-picker"
+                        model:value="{{huodongleixingIndex}}"
+                        bindchange="huodongleixingChange"
+                        range="{{huodongleixingOptions}}">
+                    <view class="down-item-picker-text">
+                        {{ruleForm.huodongleixing||"请选择活动类型"}}
+                    </view>
+                </picker>
+            </view>
+            <view class="item-box">
+                <view class="item-label">活动时间</view>
+                <view class="down-item-picker">
+                    <view class="down-item-picker-text"
+                          bind:tap="toggle"
+                          data-key="huodongshijianShow"
+                    >
+                        {{ruleForm.huodongshijian||"请选择活动时间"}}
+                    </view>
+                </view>
+            </view>
+            <van-calendar show="{{ huodongshijianShow }}"
+                          bind:close="toggle"
+                          data-key="huodongshijianShow"
+                          bind:confirm="huodongshijianChange"
+                          formatter="{{huodongshijianFormatter}}"/>
+            <view class="item-box">
+                <view class="item-label">结束时间</view>
+                <view class="down-item-picker" bindtap="onreversetimeTap">
+                    <view class="down-item-picker-text">{{ruleForm.reversetime||"请选择结束时间"}}</view>
+                </view>
+            </view>
+            <com-date isShowPicker="{{showreversetime}}"
+                      bind:dateHandler="reversetimeChange"></com-date>
+            <view class="item-box">
+                <view class="item-label">活动地点</view>
+                <input class="item-input"
+                       type="text"
+                       disabled="{{disabledForm.huodongdidian==true}}"
+                       placeholder="活动地点"
+                       value="{{ruleForm.huodongdidian}}"
+                       bindinput="valueChange"
+                       data-key="ruleForm.huodongdidian"/>
+            </view>
+            <view class="item-box">
+                <view class="item-label">互动环节</view>
+                <input class="item-input"
+                       type="text"
+                       disabled="{{disabledForm.hudonghuanjie==true}}"
+                       placeholder="互动环节"
+                       value="{{ruleForm.hudonghuanjie}}"
+                       bindinput="valueChange"
+                       data-key="ruleForm.hudonghuanjie"/>
+            </view>
+            <view class="item-box">
+                <view class="item-label">活动状态</view>
+                <picker class="down-item-picker"
+                        model:value="{{huodongzhuangtaiIndex}}"
+                        bindchange="huodongzhuangtaiChange"
+                        range="{{huodongzhuangtaiOptions}}">
+                    <view class="down-item-picker-text">
+                        {{ruleForm.huodongzhuangtai||"请选择活动状态"}}
+                    </view>
+                </picker>
+            </view>
+            <view class="item-box">
+                <view class="item-label">注意事项</view>
+                <textarea class="item_textarea"
+                          value="{{ruleForm.zhuyishixiang}}"
+                          bindinput="valueChange"
+                          data-key="ruleForm.zhuyishixiang"
+                          placeholder="注意事项"
+                          maxlength="300"></textarea>
+            </view>
+            <view class="item-box" style="display: flex;flex-wrap: wrap;">
+                <view class="item-label" style="width: 100%;text-align: left;">活动流程</view>
+                <com-edit class="item_edit"
+                          content="{{ruleForm.huodongliucheng}}"
+                          bind:contentChange="editorChange"
+                          data-key="ruleForm.huodongliucheng"
+                          placeholder="请输入活动流程"
+                ></com-edit>
+            </view>
+        </view>
+        <view class="btn-box">
+            <button  class="submit-btn"
+                     bindtap="onSubmitTap">提交
+            </button>
+        </view>
+    </view>
+
+</view>
